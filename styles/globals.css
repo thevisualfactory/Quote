@@ -1,0 +1,86 @@
+:root {
+  --rust: #B7410E;
+  --black: #1A1A1A;
+  --cream: #FFFFFF;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #__next {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Futura", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--cream);
+  color: var(--black);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.btn {
+  background: var(--rust);
+  color: white;
+  padding: 10px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: 600;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.col {
+  flex: 1;
+  min-width: 160px;
+}
+
+.small {
+  font-size: 13px;
+  color: #555;
+}
+
+.footer-note {
+  font-size: 12px;
+  color: #666;
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .container { padding: 12px; margin: 12px; }
+  .header { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
